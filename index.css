@@ -1,0 +1,336 @@
+/*Global Styling on Web Page*/
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/*Creating Styles to the web Page*/
+header{
+    position: sticky;
+    top: 0%;
+    background-color:#fff;
+    padding: 1.5rem 0rem;
+    font-size: medium;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+nav{
+    display: flex;
+    width: 95%;
+    min-height: 5vh;
+    margin: auto;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Nvas{
+    display: flex;
+    align-items: center;
+} 
+
+.Nvas{
+    flex-grow: 1;
+}
+
+.links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background-color 0.3s ease-in-out,transform 0.3s ease-in-out;
+}
+
+.links a:hover{
+  background-color: #0057ff;
+  transform: scale(1.005);
+  border-radius: 4px;
+  padding: 0rem 0.3rem;
+}
+
+.links h4{
+    border: 2px solid;
+    border-color: blue;
+    padding: 0.5rem 1rem; 
+    border-radius: 5px;
+    font-size: medium;
+    background-color: #0057ff;
+    transition: transform 0.3s ease-in
+}
+
+.links h4:hover{
+  transform: scale(0.900);
+}
+
+.links{
+    flex-grow: 1;
+}
+.links a{
+  text-decoration: none;
+  color: black;
+}
+
+.Nvas div{
+    flex-grow: 1;
+    color: rgb(53, 18, 136);
+}
+
+.links{
+    list-style: none;
+}
+
+/* styling our introduction*/
+.Intros{
+    display: flex;
+    margin: auto;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.Child_Intros h1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Child_Intros p{
+    padding: 1rem;
+}
+.Child_Intros button{
+    border-color: blue;
+    padding: 0.4rem 0.9rem;
+    border-radius: 5px;
+}
+.sizies{
+    background-color: blue;
+    color: white;
+    font-size: small;
+}
+.unsizies{
+    background-color: white;
+}
+/* styling my gallary pics */
+.Gallarys{
+    display: flex;
+    padding: 1rem 5.2rem;
+}
+.pictuers img{
+    border-radius: 5px;
+    gap: 1rem;
+}
+
+/*styling my about section*/
+.Info{
+    display: flex;
+    min-height: 60vh;
+    border: 2px solid;
+    padding: 4rem 5.2rem;
+}
+
+.Child_Info img{
+    margin: auto;
+    border-radius: 5px;
+}
+
+.box{
+    border: solid 2px;
+    min-width: 20vw;
+    min-height: 25vh;
+}
+
+.box1{
+    border: solid 2px;
+    min-width: 20vw;
+    min-height: 40vh;
+}
+
+.Info_Child h2{
+    display: flex;
+    border: solid 2px;
+    min-width: 10vw;
+    min-height: 25vh;
+}
+
+.about {
+  background: #0057ff;
+  color: white;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.about p {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* styling on my service section*/
+.services {
+  background: #ffffff;
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.services .subtitle {
+  margin: 10px 0 40px;
+  font-size: 16px;
+  color: #666;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.service-box {
+  background: #f5f7fa;
+  padding: 30px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease ease-in-out;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+.service-box .icon {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #5a50f8;
+}
+
+.service-box h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.service-box p {
+  font-size: 14px;
+  color: #555;
+}
+/* Creating a gallary section*/
+.port {
+  padding: 60px 5%;
+  text-align: center;
+  background-color: #f7f9fc;
+}
+
+.port h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #222;
+}
+
+.port-subtitle {
+  margin: 10px 0 40px;
+  color: #555;
+  font-size: 16px;
+}
+
+.port-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.port-item img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.port-item img:hover {
+  transform: scale(1.03);
+}
+
+.see-more-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color: #5a50f8;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+}
+/* sytling my footer*/
+footer {
+  background-color: #0d0d2b;
+  color: #ffffff;
+  padding: 40px 5% 20px;
+  font-size: 14px;
+}
+
+.footer_container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.footer_container h3,
+.footer_container h4 {
+  color: #ffffff;
+}
+
+.footer_about,
+.footer_links,
+.footer_contact {
+  flex: 1 1 250px;
+}
+
+.footer_links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer_links ul li {
+  margin: 8px 0;
+}
+
+.footer_links a {
+  text-decoration: none;
+  color: #bbbbbb;
+}
+
+.footer_links a:hover {
+  color: #ffffff;
+}
+
+.footer_contact p {
+  margin: 6px 0;
+}
+
+.footer_bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #222;
+  margin-top: 30px;
+  color: #aaaaaa;
+}
+/*Mobile responsive*/
+@media (max-width: 768px) {
+  .footer_container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+
+
+
+
+
+
